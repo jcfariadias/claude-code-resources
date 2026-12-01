@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+.venv/
+venv/
+.DS_Store
+# folhas pessoais geradas localmente (o modelo em templates/ é versionado)
+*.xlsx
+!plugins/*/skills/*/templates/*.xlsx
+!plugins/*/skills/*/references/*.xlsx
+~$*.xlsx

@@ -1,0 +1,17 @@
+{
+  "name": "claude-code-resources",
+  "owner": { "name": "jcfariadias", "url": "https://github.com/jcfariadias" },
+  "metadata": {
+    "description": "Plugins and skills for Claude Code and Claude (Cowork / claude.ai)."
+  },
+  "plugins": [
+    {
+      "name": "registo-alimentar",
+      "source": "./plugins/registo-alimentar",
+      "description": "Registo de refeições, treinos e macros numa folha Google Sheets, Excel/Microsoft 365 ou .xlsx local, com a tabela INSA.",
+      "version": "0.3.0",
+      "category": "productivity",
+      "keywords": ["nutrição", "calorias", "INSA", "macros"]
+    }
+  ]
+}

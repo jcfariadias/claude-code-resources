@@ -1,0 +1,10 @@
+{
+  "name": "registo-alimentar",
+  "version": "0.3.0",
+  "description": "Registo de refeições, treinos e macros numa folha de cálculo à escolha (Google Sheets, Excel/Microsoft 365 ou ficheiro .xlsx local), com a tabela INSA de composição de alimentos incluída.",
+  "author": { "name": "jcfariadias", "url": "https://github.com/jcfariadias" },
+  "homepage": "https://github.com/jcfariadias/claude-code-resources/tree/main/plugins/registo-alimentar",
+  "repository": "https://github.com/jcfariadias/claude-code-resources",
+  "license": "MIT",
+  "keywords": ["nutrição", "calorias", "INSA", "macros", "défice", "google-sheets", "excel"]
+}
